@@ -1,0 +1,7 @@
+{ "schema": 1, "phase": "E0",
+  "note": "States: ready|in_progress|done|failed|blocked. Sub-splits use .1/.2 id suffixes.",
+  "tasks": [
+    { "id": "E0-01", "phase": "E0", "milestone": "M0", "tier": "sonnet", "state": "ready",
+      "blockedBy": [], "title": "Example: fix the thing",
+      "spec": "Complete, self-contained instructions. Exact files, exact behavior, exact constraints — a fresh context must need nothing else.",
+      "acceptance": ["npm test"], "notes": "" } ] }

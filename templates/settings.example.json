@@ -1,0 +1,7 @@
+{ "permissions": {
+    "defaultMode": "acceptEdits",
+    "allow": ["Bash(npm run:*)", "Bash(npm test:*)", "Bash(node:*)", "Bash(git status:*)",
+      "Bash(git add:*)", "Bash(git commit:*)", "Bash(git push origin main)", "Bash(git log:*)",
+      "Bash(git diff:*)", "Bash(ls:*)", "Bash(mkdir:*)", "Bash(rg:*)", "Bash(grep:*)", "Bash(cat:*)"],
+    "deny": ["Bash(sudo:*)", "Bash(launchctl:*)", "Bash(git push --force:*)", "Bash(git reset --hard:*)",
+      "Bash(git rebase:*)"] } }

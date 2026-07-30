@@ -1,0 +1,3 @@
+{ "schema": 1, "currentMilestone": "M0", "currentPhase": "E0",
+  "phaseFile": "docs/expansion/queue/E0.json", "updated": "YYYY-MM-DD",
+  "note": "Orchestrators: read this, then phaseFile. Nothing else." }
